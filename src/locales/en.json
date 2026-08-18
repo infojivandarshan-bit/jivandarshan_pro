@@ -1,0 +1,1314 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "Our Story",
+        "books": "Books",
+        "workshops": "Workshops",
+        "courses": "Courses",
+        "events": "Events",
+        "recipes": "Recipes",
+        "products": "Products",
+        "blog": "Blog",
+        "contact": "Contact Us",
+        "volunteer": "Volunteer",
+        "donation": "Donation",
+        "appointment": "Appointment",
+        "diseases_title": "Diseases",
+        "gallery":"Gallery"
+    },
+    "footer": {
+        "tagline": "Embrace a holistic lifestyle with our curated programs, products, and community.",
+        "explore": "Explore",
+        "resources": "Resources",
+        "newsletter": "Newsletter",
+        "stay_updated": "Stay updated with our latest offerings.",
+        "email_placeholder": "Email Address",
+        "join": "Join Now",
+        "subscribing": "Subscribing...",
+        "terms": "Terms",
+        "privacy": "Privacy",
+        "refund": "Refund",
+        "shipping": "Shipping",
+        "rights": "All rights reserved.",
+        "proudly": "Proudly created by",
+        "marketed_by": "Marketed by",
+        "storeview": "StoreView"
+    },
+    "hero": {
+        "impacted_lives": "Impacted Lives",
+        "workshops": "Workshops",
+        "years_experience": "Years Experience",
+        "satisfaction": "Satisfaction"
+    },
+    "home": {
+        "loading": "Loading...",
+        "error": "Failed to load content. Please try again later.",
+        "search_placeholder": "Search here...",
+        "workshops": {
+            "title": "Courses",
+            "view_all_courses": "View All Courses",
+            "discription": "Discover transformative wellness courses designed to help you achieve optimal health and vitality.",
+            "subtitle": "Attend from the comfort of your home ",
+            "loading": "Loading upcoming workshops...",
+            "empty": "No workshops at the moment. Check back soon!",
+            "add_to_cart": "Add to Cart",
+            "added": "Added",
+            "buy_now": "Buy Now",
+            "enroll_now": "Enroll Now",
+            "free": "Free",
+            "off": "% off",
+            "oops": "Oops!",
+            "you_may_also_like_this": "You may also like this",
+            "you_may_also_like_this_dis": "Explore more courses related to your interests",
+            "recently_viewed": "Recently Viewed"
+        },
+        "appointment": {
+            "title": "Book Appointment",
+            "subtitle": "Choose your preferred session and select a convenient time slot",
+            "step_1": "1. Choose Your Session",
+            "step_2": "2. Select Date & Time",
+            "step_3": "3. Your Information",
+            "expert_tutor": "Expert Tutor",
+            "confirmed": "Booking Confirmed",
+            "follow_up": "We’ll follow up with you shortly.",
+            "book_another": "Book Another Session",
+            "processing": "Processing…",
+            "confirm": "Confirm Booking",
+            "manual_confirm": "Manual confirmation • No payment required now",
+            "error_load_sessions": "Could not load available sessions",
+            "select_slot_error": "Please select a time slot",
+            "booking_success": "Appointment booked successfully!",
+            "booking_failed": "Booking failed",
+            "form": {
+                "first_name": "First Name",
+                "last_name": "Last Name",
+                "email": "Email",
+                "phone": "Phone",
+                "placeholder_first": "Your first name",
+                "placeholder_last": "Your last name",
+                "placeholder_email": "Your email",
+                "placeholder_phone": "Your phone"
+            }
+        },
+        "books": {
+            "title": "Books",
+            "subtitle": "From deep philosophy to delicious recipes",
+            "view_details": "View Details",
+            "no_reviews": "No reviews",
+            "off": "% OFF",
+            "save": "Save"
+        },
+        "products": {
+            "title": "Our Products",
+            "view_details": "View Details",
+            "save": "Save ₹",
+            "no_reviews": "No reviews yet",
+            "off": "% OFF"
+        },
+        "team": {
+            "title": "Meet Our Expert Team",
+            "subtitle": "A passionate group of professionals guiding you toward a healthier life.",
+            "loading": "Loading...",
+            "failed": "Failed to load team"
+        },
+        "blog": {
+            "title_home": "Our Blog",
+            "subtitle_home": "Discover wellness tips, nutrition insights, and healthy living inspiration.",
+            "view_all": "View All Blogs"
+        },
+        "recipes": {
+            "title_home": "Kitchen Recipes",
+            "subtitle_home": "Discover simple, healing, and delicious plant-based recipes to nourish your body and soul.",
+            "how_to_make_it":"How to Make It"
+        },
+        "volunteer": {
+            "title": "Volunteer at NDS",
+            "subtitle": "Serve selflessly, learn, and grow through the NDS way.",
+            "how_title": "How can you Volunteer?",
+            "how_subtitle": "Choose volunteering work that helps you grow spiritually."
+        },
+        "donation": {
+            "hero_title": "Get In Touch & Support NDS",
+            "form_title": "Make Your Contribution",
+            "annadanam_description": "Annadanam is offered twice a day to thousands of guests, sanyasis, brahmacharis, residents and volunteers at the NDS Center, who have dedicated their lives to uplifting human consciousness and contributing to the wellbeing of all.",
+            "success_title": "Request Accepted!",
+            "success_message_1": "Thank you for your generous intention. We have stored your request and our team will contact you on",
+            "success_message_2": "shortly.",
+            "bank_details": "Official Bank Details",
+            "account_name": "Account Name",
+            "bank_name": "Bank Name",
+            "ifsc_code": "IFSC Code",
+            "account_number": "Account Number",
+            "call_soon": "We will call you soon",
+            "select_amount": "Select Amount",
+            "custom_amount_placeholder": "Enter custom amount",
+            "message_label": "Message / Note (Optional)",
+            "another_request": "Make another request",
+            "save_details": "Please save these bank details for your reference",
+            "proceed_payment": "Proceed to Payment",
+            "note_placeholder": "Add a note with your donation...",
+            "featured": "Featured",
+            "cheque_demand_draft": "Cheque / Demand Draft",
+            "donate_annadanam": "Donate for Healthy Meals",
+            "other_options": "Other Donation Options",
+            "other_options_subtitle": "Support various initiatives that contribute to nutrition and health",
+            "offline_options": "Offline Donation Options",
+            "offline_options_subtitle": "While we encourage donations made through online payment options, you can also make offline donations.",
+            "tax_exempt": "All donations are exempt from Income Tax under Section 80G of the Income Tax Act.",
+            "ach": "ACH(Automatic Clearing House)",
+            "ach_desc": "All donations for NDS projects can be made as a regular monthly contribution through ACH (Automatic Clearing House).",
+            "inkind": "In-Kind Donations",
+            "inkind_desc": "Another way to help NDS initiatives is through in-kind, non-cash donations, especially for providing meals.",
+            "success_toast": "Request received! We'll contact you soon.",
+            "purposes": {
+                "annadanam": "Healthy Meals",
+                "infrastructure": "Infrastructure",
+                "corpus": "Corpus Fund",
+                "general": "General Donation",
+                "conscious_planet": "Nutrition Awareness",
+                "save_soil": "Save Soil Movement"
+            },
+            "donation_purpose": "Donation Purpose"
+        }
+    },
+    "blog": {
+        "title": "Our Blog",
+        "subtitle": "Discover expert insights, wellness tips, and inspiring stories about balanced nutrition, fitness, and healthy living.",
+        "empty": "No published blog posts available at the moment.",
+        "loading": "Loading blogs...",
+        "retry": "Retry",
+        "prev": "Previous",
+        "next": "Next"
+    },
+    "faq": {
+        "title": "Frequently Asked Questions",
+        "subtitle": "Find quick answers to common questions about our diet plans, nutrition philosophy, and lifestyle programs.",
+        "still_have_questions": "Still have questions?",
+        "contact_team": "Contact our team",
+        "happy_to_help": "and we’ll be happy to help!",
+        "items": [
+            {
+                "question": "What is New Diet System (NDS)?",
+                "answer": "New Diet System (NDS) is a natural, lifestyle-based health approach that focuses on correct food combinations, digestion improvement, and long-term wellness instead of temporary treatment."
+            },
+            {
+                "question": "Who can follow the New Diet System?",
+                "answer": "NDS can be followed by people of all age groups, including those dealing with lifestyle disorders, digestion issues, weight imbalance, or anyone who wants to improve overall health naturally."
+            },
+            {
+                "question": "Does NDS require medicines or supplements?",
+                "answer": "No. New Diet System does not depend on medicines or supplements. It works mainly through food correction, daily routine changes, and natural principles that support the body’s healing process."
+            },
+            {
+                "question": "How is NDS different from other diet plans?",
+                "answer": "Unlike calorie-based or restrictive diets, NDS focuses on how and when food is eaten. It aims to correct the root cause of health problems rather than just managing symptoms."
+            },
+            {
+                "question": "How long does it take to see results with NDS?",
+                "answer": "Results vary from person to person. Many individuals start noticing positive changes within a few weeks, while long-term benefits depend on consistency and lifestyle adoption."
+            }
+        ],
+        "faqData": [
+    {
+      "id": "ndsOverview",
+      "title": "About the New Diet System (NDS)",
+      "children": [
+        {
+          "id": "whatIsNds",
+          "question": "What is the New Diet System (NDS)?",
+          "answer": "The New Diet System (NDS) is a structured nutrition program designed to improve overall health through balanced meals, sustainable habits, and personalized diet planning."
+        },
+        {
+          "id": "whoIsItFor",
+          "question": "Who can follow the NDS program?",
+          "answer": "NDS is suitable for adults of all fitness levels who want to improve their eating habits. Special plans are available for weight management, muscle gain, and general wellness."
+        },
+        {
+          "id": "medicalConditions",
+          "question": "Is NDS safe for people with medical conditions?",
+          "answer": "If you have medical conditions such as diabetes, thyroid issues, or food allergies, we recommend consulting your healthcare provider before starting NDS."
+        }
+      ]
+    },
+    {
+      "id": "dietPlans",
+      "title": "Diet Plans & Customization",
+      "children": [
+        {
+          "id": "personalizedPlans",
+          "question": "Are diet plans personalized?",
+          "answer": "Yes. NDS creates personalized meal plans based on your age, lifestyle, dietary preferences, health goals, and activity level."
+        },
+        {
+          "id": "vegNonVeg",
+          "question": "Does NDS support vegetarian and non-vegetarian diets?",
+          "answer": "Absolutely. NDS supports vegetarian, vegan, eggitarian, and non-vegetarian meal plans."
+        },
+        {
+          "id": "allergies",
+          "question": "Can I exclude certain foods due to allergies or preferences?",
+          "answer": "Yes. You can exclude foods you are allergic to or simply dislike, and NDS will adjust your plan accordingly."
+        }
+      ]
+    },
+    {
+      "id": "programUsage",
+      "title": "Using the NDS Program",
+      "children": [
+        {
+          "id": "mealFrequency",
+          "question": "How many meals are included per day?",
+          "answer": "Most NDS plans include 3 main meals and 1–2 healthy snacks per day, depending on your selected program."
+        },
+        {
+          "id": "eatingOut",
+          "question": "Can I follow NDS if I eat out frequently?",
+          "answer": "Yes. NDS provides smart food choices and portion guidance to help you stay on track even when eating out."
+        },
+        {
+          "id": "missedMeals",
+          "question": "What if I miss a meal or cheat occasionally?",
+          "answer": "Missing a meal or having an occasional indulgence is okay. NDS focuses on consistency over perfection."
+        }
+      ]
+    },
+    {
+      "id": "resultsAndTracking",
+      "title": "Results & Progress Tracking",
+      "children": [
+        {
+          "id": "seeResults",
+          "question": "How soon can I see results with NDS?",
+          "answer": "Most users start noticing improvements in energy and digestion within 1–2 weeks. Visible physical changes typically appear within 4–6 weeks."
+        },
+        {
+          "id": "weightLoss",
+          "question": "Does NDS guarantee weight loss?",
+          "answer": "Results vary based on consistency, metabolism, and lifestyle. NDS promotes healthy and sustainable progress rather than rapid weight loss."
+        },
+        {
+          "id": "progressTracking",
+          "question": "How do I track my progress?",
+          "answer": "You can track your progress using body measurements, weight changes, energy levels, and overall well-being."
+        }
+      ]
+    },
+    {
+      "id": "supportAndPricing",
+      "title": "Support & Pricing",
+      "children": [
+        {
+          "id": "expertSupport",
+          "question": "Do I get expert or nutritionist support?",
+          "answer": "Yes. Selected NDS plans include access to certified nutritionists for guidance and plan adjustments."
+        },
+        {
+          "id": "subscriptionFee",
+          "question": "Is there a subscription fee for NDS?",
+          "answer": "NDS offers both free and premium plans. Premium plans include advanced customization and expert support."
+        },
+        {
+          "id": "cancelPlan",
+          "question": "Can I cancel or change my plan anytime?",
+          "answer": "Yes. You can upgrade, downgrade, or cancel your plan at any time from your account settings."
+        }
+      ]
+    }
+  ]
+    },
+    "contact": {
+        "title": "Get in Touch",
+        "subtitle": "Have questions or feedback? We’d love to hear from you! Fill out the form and our team will connect with you shortly.",
+          "address1":"1st floor, Ishwarkrupa soc, Bombay Market-Punagam Rd, Trikamnagar-2, Laxmi Kripa Society, Varachha, Surat, Gujarat 395010",
+          "address2":"410, 4th Floor,Proton plus,Above croma Showroom,B/h. star Bazar, Pal, adajan, surat",
+        "form": {
+            "full_name": "Full Name",
+            "email": "Email Address",
+            "message": "Your Message",
+            "placeholder_name": "Enter your name",
+            "placeholder_email": "Enter your email",
+            "phone": "Phone Number",
+            "placeholder_phone": "Enter your 10-digit phone number",
+            "placeholder_message": "Type your message...",
+            "send": "Send Message",
+            "sending": "Sending..."
+        },
+        "messages": {
+            "success": "Thank you! Your message has been sent successfully.",
+            "error": "Something went wrong. Please try again.",
+            "network_error": "Network error. Please check your connection and try again."
+        }
+    },
+    "about": {
+        "intro": {
+            "title": "About Us",
+            "subtitle": "Jivan Darshan – New Diet System (NDS)",
+            "desc": "Jivan Darshan – New Diet System (NDS) is a holistic life-awareness and wellness platform that focuses on understanding the root cause of problems rather than just managing symptoms. We believe that true health, peace, and happiness come from right understanding, right lifestyle, and right mindset. In today’s fast-paced world, most physical, mental, and emotional problems are deeply connected to stress, unresolved emotions, unhealthy habits, and lack of self-awareness. At Jivan Darshan NDS, we help individuals reconnect with their natural balance by addressing mind, body, and lifestyle together."
+        },
+        "journey": {
+            "title": "Our Story",
+            "desc": "It is shared through our online workshops (ranging from 3 to 21 days), books and videos. Founded in 2017, today, NDS (New Diet System) Movement has exploded into a thriving community of thousands of people across India, becoming one of the largest health revolutions in the nation."
+        },
+        "mission": {
+    "title": "🌿 Our Mission – Jivan Darshan NDS",
+    "tagline": "“Be Your Own Doctor.”",
+    "description": "Our mission is to guide people toward a disease-free, hospital-free, and medicine-free life through a natural lifestyle and proper understanding of the body and mind.",
+    "goals_intro": "We aim that:",
+    "goals": [
+      "People heal from illnesses through natural methods",
+      "Dependence on medicines and hospitals is reduced",
+      "Healthy eating habits and lifestyle practices are adopted",
+      "The mind becomes calm, positive, and strong",
+      "People improve their habits and thinking patterns"
+    ],
+    "belief": "At Jivan Darshan NDS, we believe that when the body and mind receive the right nutrition, the right lifestyle, the right thoughts, and the right guidance, they naturally possess the power to heal themselves — so that every individual can truly become their own doctor."
+  },
+        "vision": {
+    "title": "🌿 Our Vision – Jivan Darshan NDS",
+    "intro": "We envision a society where:",
+    "points": [
+      "People live a life free from physical and mental illnesses",
+      "Natural living becomes a daily habit",
+      "Families adopt healthy food and a disciplined daily routine",
+      "People remain mentally calm and emotionally balanced",
+      "People do not depend on medicines and hospitals for minor or major health issues",
+      "Every individual understands the power of their body and mind"
+    ],
+    "conclusion": "Our vision is a future where every person lives with a healthy body, a peaceful mind, and an energetic life — disease-free, hospital-free, and medicine-free."
+  },
+        "what_we_do": {
+            "title": "What We Do",
+            "desc": "At Jivan Darshan NDS, we offer : Personal Counseling & Guidance\nAwareness Sessions & Workshops\nLifestyle & Mindset Transformation Programs\nHealth & Emotional Wellbeing Support"
+        },
+        "values": {
+            "title": "Our Core Values",
+            "subtitle": "These principles guide everything we do — from natural nutrition to mindfulness and overall well-being.",
+            "integrity": {
+                "title": "Integrity",
+                "desc": "We follow honesty and transparency in everything we do, helping individuals trust the process and themselves."
+            },
+            "sustainability": {
+                "title": "Sustainability",
+                "desc": "We promote sustainable and natural practices that benefit both individuals and the environment."
+            },
+            "empowerment": {
+                "title": "Empowerment",
+                "desc": "We empower people to take control of their health, lifestyle, and overall well-being."
+            }
+        },
+        "mission_alt": {
+            "desc": "Our mission is to spread right understanding of life and health, so people can : Heal from within\nLive stress-free and meaningful lives\nExperience clarity, balance, and inner peace"
+        }
+    },
+    "volunteer": {
+        "activities": {
+            "health_awareness": {
+                "title": "Health Awareness",
+                "desc": "Participate in awareness initiatives that introduce people to the principles of the New Diet System. Help others understand how food alone can become a powerful tool for health and healing."
+            },
+            "practical_service": {
+                "title": "Learn Through Practical Service",
+                "desc": "Volunteering with NDS allows you to learn by doing. From food preparation to lifestyle guidance, every activity deepens your understanding of natural living."
+            },
+            "nature": {
+                "title": "Live Close to Nature",
+                "desc": "Experience a simple, disciplined lifestyle aligned with nature. Natural food, clean surroundings, and mindful routines help restore balance in body and mind."
+            }
+        },
+        "options": {
+            "awareness": {
+                "title": "Spreading NDS Awareness",
+                "desc": "Share NDS principles through talks, discussions, and interactions to inspire others."
+            },
+            "diet_guidance": {
+                "title": "Diet Guidance & Support",
+                "desc": "Guide people on NDS food habits, fasting, and routines for healthy living."
+            },
+            "events": {
+                "title": "Organizing NDS Camps & Events",
+                "desc": ": Plan and manage NDS camps, workshops, and group activities for learning."
+            },
+            "kitchen": {
+                "title": "Helping in Community Kitchens",
+                "desc": "Volunteer to prepare and serve natural NDS meals promoting healthy habits."
+            },
+            "content": {
+                "title": "Content & Translation Support",
+                "desc": "Write, translate, or share NDS content to spread knowledge across languages."
+            },
+            "mentorship": {
+                "title": "Personal Example & Mentorship",
+                "desc": "Live NDS lifestyle and guide others through example and mentorship."
+            }
+        }
+    },
+    "Courses": {
+        "Notes": "We do not practice or use any kind of yoga, medicine, or any form of power ourselves. We only provide raw foods.",
+        "ImportantNote": "Important Note",
+        "explore_courses":"Explore Courses",
+        "available_courses":"Our LMS Courses",
+        "explore_courses1":"Learn from expert instructors with structured video lectures, notes, and exams",
+        "no_courses_found":"No Courses Available",
+        "no_courses_message":"We're constantly adding new courses. Please check back soon!",
+        "view_details":"View Course",
+        "start_free_trial": "Start 3-Day Free Trial",
+        "noDescription":"No description available."
+    },
+     "common": {
+            "loading": "Loading...",
+            "loading_courses":"Loading your courses...",
+            "error": "Error",
+            "registration": "Registration",
+            "faq": "FAQ",
+            "created":"Created",
+            "actions":"Actions",
+            "cancel":"Cancel",
+            "addQuestion":"Add Question",
+            "save":"save",
+            "update":"update",
+            "questions":"Questions",
+            "clear":"Clear search",
+            "please_login": "Please login to view exams",
+        "failed_to_load": "Failed to load exams",
+        "something_went_wrong": "Something went wrong",
+        "loading_exams": "Loading available exams...",
+        "try_again": "Try Again",
+        "minutes": "minutes",
+        "back_to_home": "Back to Home",
+        "invalid_exam_id": "Invalid exam ID",
+        "failed_to_load_exam": "Failed to load exam",
+        "back_to_exams": "Back to Exams",
+        "As_per_consultation":"As per consultation",
+        "free": "Free",
+         "left": "Left",
+          "remaining": "Remaining",
+          "answered": "Answered",
+          "session_expired": "Session expired",
+          "choose_your_plan":"Choose Your Plan",
+            "loading_plans":"Loading Plans...",
+    "as_per_consultation": "As per consultation",
+    "duration": "Duration",
+    "selected_plan": "Selected Plan",
+    "persons": "Persons",
+    "room_type": "Room Type",
+    "ac_room": "AC Room",
+    "ac": "AC",
+    "non_ac": "Non-AC",
+    "price_breakdown": "Price Breakdown",
+    "total_amount": "Total Amount",
+    "discount_applied": "discount applied",
+    "stay": "Stay",
+    "meals": "Meals",
+    "housekeeping": "Housekeeping",
+    "pax": "Pax",
+    "terms_agree": "I agree to the",
+    "terms_conditions": "Terms & Conditions",
+    "enroll_now": "Enroll Now",
+    "processing": "Processing...",
+    "close": "Close",
+    "price_breakdown_not_available": "Detailed breakdown not available",
+    "commonenroll_now":"Enroll Now",
+    "whatsApp_community_group":"WhatsApp Community Group",
+    "no_paid_courses_available_at_the_moment":"No paid courses available at the moment."
+       },
+    "cart": {
+        "title": "Your Shopping Cart",
+        "total_amount": "Total amount",
+        "start_shopping": "Start Shopping",
+        "back": "Back",
+        "empty_cart": "Looks like you haven't added anything yet.",
+        "remove": "Remove",
+        "clear_cart": "Clear Cart",
+        "proceed_checkout": "Proceed to Checkout",
+        "continue_shopping": "Continue Shopping",
+        "shipping_address": "Shipping Address",
+        "subtotal": "Subtotal",
+        "added":"Added",
+        "add_to_cart":"Add to Cart",
+    "shipping": "Shipping",
+    "checkout_title": "Delivery Details (COD)",
+        "form": {
+            "first_name": "First Name",
+            "last_name": "Last Name",
+            "email": "Email",
+            "phone": "Phone",
+            "address": "Address",
+            "city": "City",
+            "province": "State/Province",
+            "zip": "Zip Code",
+            "placeholder_first": "Enter first name",
+            "placeholder_last": "Enter last name",
+            "placeholder_email": "Enter email",
+            "placeholder_phone": "Enter phone",
+            "placeholder_address": "Enter address",
+            "placeholder_city": "Enter city",
+            "placeholder_province": "Enter state",
+            "placeholder_zip": "Enter zip code"
+        },
+        "shipping_method": "Shipping Method",
+    "loading_shipping": "Loading shipping options for your location...",
+    "no_shipping_available": "No shipping options available",
+    "no_shipping_desc": "Please verify your pincode or contact support",
+    "cod_message_1": "Pay",
+    "cod_message_2": "on delivery (Cash on Delivery)",
+    "processing": "Processing Order...",
+    "place_order": "Place Order ",
+    "error_correct": "Please correct the highlighted errors.",
+    "order_failed": "Failed to place order. Please try again."
+    },
+    "enrollments": {
+        "title": "My Enrollments",
+        "loading": "Loading your courses...",
+        "error": "Failed to load enrollments",
+        "session_expired": "Session expired. Please login again.",
+        "empty": "You haven't enrolled in any courses yet.",
+        "empty_title": "No enrollments yet",
+    "empty_desc": "Start your wellness journey by enrolling in one of our transformative programs.",
+    "browse_programs": "Browse Programs",
+    "enrolled_on": "Enrolled on",
+    "free": "Free",
+    "default_course_title": "Wellness Program",
+        "back": "Back",
+        "try_again": "Try Again",
+        "oops": "Oops!"
+    },
+    "orders": {
+        "title": "My Orders",
+        "loading": "Loading your orders...",
+        "back": "Back",
+        "singular": "order",
+        "plural": "orders",
+        "placed_so_far": "placed so far",
+        "order_id": "Order ID",
+        "date": "Date",
+        "status": "Status",
+        "amount": "Amount",
+        "no_orders": "You haven't placed any orders yet.",
+        "statuses": {
+            "pending": "Pending",
+            "processing": "Processing",
+            "shipped": "Shipped",
+            "delivered": "Delivered",
+            "cancelled": "Cancelled"
+        }
+    },
+    "admin": {
+        "dashboard": {
+            "overview": "Overview",
+            "welcome": "Welcome back! Here's what's happening today.",
+            "total_revenue": "Total Revenue",
+            "total_orders": "Total Orders",
+            "active_users": "Active Users",
+            "products_sold": "Products Sold",
+            "recent_orders": "Recent Orders",
+            "view_all": "View All"
+        },
+        "products": {
+            "title": "Products",
+            "add_product": "Add Product",
+            "search": "Search products...",
+            "matching_products": "Matching Products",
+            "filter": "Filter",
+            "in_stock": "in stock",
+            "active": "Active",
+            "inactive": "Inactive",
+          
+            "columns": {
+                "product": "Product",
+                "price": "Price",
+                "inventory": "Inventory",
+                "status": "Status",
+                "actions": "Actions"
+            }
+        },
+      "exam_management": {
+      "title": "Exam Management"
+         },
+    "exam": {
+        "title": "Exam",
+        "my_exam_results": "My Exam Results",
+        "pending": "Pending",
+        "my_results":"My Exam Results",
+        "attempt": "Attempt",
+        "submitted": "Submitted",
+        "resultNotPublished": "Result Not Published Yet",
+    "waitForPublish": "Your score, correct answers, and performance details will be visible once the admin publishes the result.",
+    "viewDetailedAttempt": "View Detailed Attempt",
+      "create_new": "Create New Exam",
+      "course":"Associated Course",
+      "edit_exam": "Edit Exam",
+      "title_EN": "Title (EN)",
+      "title_HI": "Title (HI)",
+      "title_GU": "Title (GU)",
+      "description_EN": "Description (EN)",
+      "description_HI": "Description (HI)",
+      "description_GU": "Description (GU)",
+      "duration_minutes": "Duration (minutes)",
+      "no_exams_found": "No exams found",
+      "create_first": "Create your first exam to get started.",
+      "available_exams": "Available Exams",
+    "select_exam_description": "Select an exam to test your knowledge and track your progress",
+    "no_exams_available": "No Exams Available Yet",
+    "check_back_soon": "We're preparing new exams for you. Please check back soon!",
+    "start_exam": "Start Exam",
+     "time_ended": "Exam time has ended",
+      "started_successfully": "Exam started successfully",
+    "preparing": "Preparing your exam...",
+    "default_title": "Exam",
+    "duration": "Duration",
+    "time_remaining": "Time Remaining",
+     "not_started_yet": "Exam not started yet",
+    "progress": "Progress",
+    "question_number": "Question",
+    "marks": "marks",
+    "no_questions": "No questions available for this exam",
+    "of": "of",
+    "answered": "answered",
+    "submitting": "Submitting...",
+    "submit_exam": "Submit Exam",
+    "time_up_auto_submit": "Time is up! Submitting automatically...",
+    "answer_all_questions": "Please answer all questions before submitting",
+    "submitted_success": "Exam submitted!",
+    "time_expired":"Exam time has expired"
+    },
+    "question": {
+      "add_new": "Add Question",
+      "question_text": "Question Text",
+      "options_select_correct": "Options (select correct one)",
+      "marks": "Marks"
+    },
+    "error": {
+      "failed_to_load": "Failed to load exams",
+      "failed_to_save": "Failed to save exam",
+      "failed_to_delete": "Delete failed"
+    },
+    "success": {
+      "exam_created": "Exam created successfully!",
+      "exam_updated": "Exam updated successfully!",
+      "exam_deleted": "Exam deleted successfully",
+      "question_added": "Question added successfully!"
+    },
+    "validation": {
+      "one_correct_option": "Exactly one option must be marked as correct.",
+      "all_options_required": "All options must have text in all languages."
+    }
+    },
+    "program_detail": {
+        "enroll_now": "Enroll Now",
+        "buy_now": "Buy Now",
+        "add_to_cart": "Add to Cart",
+        "curriculum": "Curriculum",
+        "inclusions": "What's Included",
+        "exclusions": "What's Not Included",
+        "outcomes": "Learning Outcomes",
+        "instructor": "Instructor",
+        "duration": "Duration",
+        "language": "Language",
+        "level": "Level",
+        "back": "Back"
+    },
+    "auth": {
+        "login": {
+            "title": "Admin Login",
+            "email": "Email",
+            "password": "Password",
+            "sign_in": "Sign In",
+            "remember_me": "Remember me",
+            "forgot_password": "Forgot password?",
+            "invalid": "Invalid credentials",
+            "required": "This field is required"
+        },
+        "profile": {
+            "title": "My Profile",
+            "name": "Name",
+            "email": "Email",
+            "phone": "Phone",
+            "edit": "Edit",
+            "save": "Save Changes",
+            "logout": "Logout",
+            "logout_confirm": "Are you sure you want to logout?",
+            "please_login": "Please login to view your profile",
+            "my_orders": "My Orders",
+            "orders_desc": "Track, return or buy things again",
+            "my_wishlist": "My Wishlist",
+            "wishlist_desc": "Your favorite items saved",
+            "my_enrollments": "My Enrollments",
+            "enrollments_desc": "View your enrolled wellness courses",
+            "account_since": "Account Since",
+            "member_role": "Member Role",
+            "verified_status": "Verified Status",
+            "verified_level": "Level 1",
+            "default_role": "Customer",
+            "roles": {
+                "admin": "Admin",
+                "customer": "Customer",
+                "volunteer": "Volunteer",
+                "member": "Member"
+            }
+        }
+    },
+    "wishlist": {
+        "title": "My Wishlist",
+        "empty": "Your wishlist is empty",
+        "remove": "Remove from Wishlist",
+        "add_to_cart": "Add to Cart",
+        "items_count": "items in your wishlist",
+        "back": "Back",
+        "item": "item",
+        "items": "items",
+        "saved_later": "saved for later",
+        "loading": "Loading your wishlist...",
+        "discover": "Discover our curated collection of natural products and save your favorites here.",
+        "start_shopping": "Start Shopping"
+    },
+    "event_detail": {
+        "title": "Event Details",
+        "date": "Date",
+        "time": "Time",
+        "location": "Location",
+        "register": "Register Now",
+        "register_success": "Registration successful!",
+        "register_failed": "Registration failed",
+        "speakers": "Speakers",
+        "agenda": "Agenda",
+        "faqs": "FAQs",
+        "not_found": "Event not found",
+        "back": "Back to Events",
+        "back_events": "Back to Events",
+         "back_to_events": "Back to Events",
+    "event_details": "Event Details",
+    "instructors": "Instructors",
+    "mode": "Mode",
+    "online_event": "Online Event",
+    "venue_tba": "Venue to be announced",
+    "status": "Status",
+    "language": "Language",
+    "price": "Price",
+    "about_event": "About This Event",
+    "no_description": "No detailed description available.",
+    "highlights": "Highlights",
+    "agree_terms": "I agree to the",
+    "terms_conditions": "Terms & Conditions",
+    "add_to_cart": "Add to Cart",
+    "added_to_cart": "Added to Cart",
+    "not_available": "Not Available",
+    "register_now": "Register Now",
+    "enroll_now": "Enroll Now",
+    "closed": "Closed",
+    "past": "Past",
+    "upcoming": "Upcoming",
+    "event_not_found": "Event not found",
+    "loading": "Loading Event...",
+    "already_registered":"Already Registered",
+    "view_my_enrollments":"View My Enrollments"
+    },
+    "reviews": {
+        "title": "Customer Reviews",
+        "no_reviews": "No reviews yet",
+        "be_first": "Be the first to review!",
+        "write_review": "Write a review",
+        "out_of_5": "out of 5",
+        "based_on": "Based on",
+        "review": "review",
+        "reviews": "reviews",
+        "form": {
+            "title": "Write a Review",
+            "rating": "Your Rating",
+            "review_title": "Review Title (Optional)",
+            "review_title_placeholder": "e.g. Life-changing detox!",
+            "your_review": "Your Review",
+            "review_placeholder": "Share your honest experience...",
+            "submit": "Submit Review",
+            "submitting": "Submitting...",
+            "cancel": "Cancel",
+            "success": "Thank you! Your review has been submitted and is awaiting approval.",
+            "be_first_to_share": "Be the first to share your experience with this product!"
+        }
+    },
+   "terms": {
+  "title": "Terms & Conditions",
+   "subtitle": "Jivan Darshan – New Diet System (NDS) | Managed by Storeview",
+  "last_updated": "Last Updated: February 2026",
+
+  "overview": "Company Overview & Business Nature",
+  "overview_content_1": "Jivan Darshan – New Diet System (NDS) is a wellness and lifestyle guidance brand owned and operated by Storeview.",
+  "overview_content_2": "We provide educational wellness programs, diet guidance, yoga practices, kriyas, workshops, counseling sessions, and holistic lifestyle support designed to promote awareness and well-being.",
+  "overview_content_3": "All services offered by Jivan Darshan – NDS are educational and awareness-based in nature.",
+  "overview_content_4": "By using our website, enrolling in programs, or accessing services, you agree to the following Terms & Conditions.",
+  "overview_content_5": "If you do not agree with any part of these Terms, please do not use our website or services.",
+
+  "eligibility_and_website_use": "Eligibility & User Responsibility",
+  "eligibility_content_1": "You must be at least 18 years old or using the website under parental or guardian consent.",
+  "eligibility_content_2": "You agree to provide accurate and complete information when registering or contacting us.",
+  "eligibility_content_3": "You agree to consult qualified medical professionals before making changes to your diet, lifestyle, or health routines.",
+
+  "general_conditions": "Acceptance of Terms",
+  "general_content_1": "By accessing our website or enrolling in any program, you agree to be bound by these Terms & Conditions.",
+  "general_content_2": "We reserve the right to refuse service to anyone for any reason at any time.",
+  "general_content_3": "Continued use of our website constitutes acceptance of these Terms.",
+
+  "health_wellness_educational_disclaimer": "Health, Wellness & Educational Disclaimer",
+  "disclaimer_content_1": "All programs, diet plans, kriyas, therapies, consultations, and guidance provided by Jivan Darshan – NDS are educational in nature.",
+  "disclaimer_content_2": "We do not claim to diagnose, treat, cure, or prevent any disease.",
+  "disclaimer_content_3": "Our services are not a substitute for professional medical advice, diagnosis, or treatment.",
+  "disclaimer_content_4": "Participation in any program is voluntary and at your own discretion and responsibility.",
+
+  "accuracy_of_information": "Information Accuracy",
+  "accuracy_content_1": "We strive to provide accurate and updated information, however we do not guarantee completeness or accuracy of all content.",
+  "accuracy_content_2": "Content may be modified or updated at any time without prior notice.",
+
+  "programs_courses_services": "Programs, Courses & Services",
+  "programs_content_1": "Certain programs, workshops, consultations, and services may be available only online or at specific locations.",
+  "programs_content_2": "Descriptions, schedules, pricing, and availability are subject to change without notice.",
+  "programs_content_3": "We reserve the right to modify or discontinue any service at any time.",
+  "programs_content_4": "Results may vary and no guaranteed outcomes are promised.",
+
+  "fees_payments_refunds": "Fees, Payments & Registrations",
+  "fees_content_1": "Registrations are confirmed only after successful payment.",
+  "fees_content_2": "You agree to provide accurate payment and registration information.",
+  "fees_content_3": "Refunds and cancellations, if applicable, are governed by our Refund Policy.",
+
+  "optional_tools_third_party": "Third-Party Tools & Services",
+  "tools_content_1": "We may provide access to third-party tools or services for convenience.",
+  "tools_content_2": "We are not responsible for any issues arising from the use of third-party services.",
+
+  "third_party_links": "Third-Party Links",
+  "links_content_1": "Our website may contain links to third-party websites.",
+  "links_content_2": "We are not responsible for the content, policies, or practices of third-party sites.",
+
+  "user_feedback_submissions": "User Feedback & Submissions",
+  "feedback_content_1": "By submitting feedback, testimonials, or suggestions, you grant us permission to use them for educational or promotional purposes.",
+  "feedback_content_2": "You agree not to submit unlawful, misleading, or harmful content.",
+
+  "personal_information": "Personal Information",
+  "personal_content": "Your submission of personal information is governed by our Privacy Policy.",
+
+  "errors_omissions": "Errors & Omissions",
+  "errors_content": "We reserve the right to correct any errors or inaccuracies and update information at any time without prior notice.",
+
+  "prohibited_uses": "Prohibited Activities",
+  "prohibited_content_1": "You agree not to use the website or services for:",
+  "prohibited_list_1": "Any unlawful or fraudulent purpose",
+  "prohibited_list_2": "Copying or reselling programs without permission",
+  "prohibited_list_3": "Harassment, abuse, or harmful conduct",
+  "prohibited_list_4": "Spreading malware or harmful code",
+  "prohibited_list_5": "Misuse of personal or website data",
+  "prohibited_content_2": "Violation may result in termination of access.",
+
+  "disclaimer_warranties_liability": "Limitation of Liability",
+  "liability_content_1": "All services are provided on an 'as is' and 'as available' basis.",
+  "liability_content_2": "Jivan Darshan – NDS and Storeview shall not be liable for any direct or indirect damages arising from use of our services.",
+
+  "indemnification": "Indemnification",
+  "indemnification_content": "You agree to indemnify and hold harmless Jivan Darshan – NDS and Storeview from any claims arising from misuse of services or violation of these Terms.",
+
+  "severability": "Severability",
+  "severability_content": "If any provision of these Terms is found unenforceable, remaining provisions shall remain valid.",
+
+  "termination": "Termination",
+  "termination_content": "We reserve the right to terminate or suspend access to our services if these Terms are violated.",
+
+  "entire_agreement": "Entire Agreement",
+  "entire_content": "These Terms constitute the entire agreement between you and Jivan Darshan – NDS.",
+
+  "governing_law": "Governing Law",
+  "governing_content": "These Terms are governed by the laws of India.",
+
+  "changes_to_terms": "Changes to Terms",
+  "changes_content": "We reserve the right to update these Terms at any time. Continued use constitutes acceptance of changes.",
+
+  "contact_information": "Contact Information",
+  "contact_content": "For questions regarding these Terms & Conditions, please contact us at:\ninfo@jivandarshan.life",
+
+  "communication_consent": "Communication Consent",
+  "communication_content": "By sharing your contact details, you consent to receive updates, program information, and occasional promotional communication from Jivan Darshan – NDS."
+},
+    "privacy": {
+  "title": "Privacy Policy",
+  "subtitle": "Jivan Darshan – New Diet System (NDS) | Managed by Storeview",
+  "introduction": "Overview",
+  "introduction_content_1": "Jivan Darshan – New Diet System (NDS) is a wellness brand owned and operated by Storeview. Your privacy is important to us and we are committed to protecting your personal information.",
+  "introduction_content_2": "This Privacy Policy explains how Storeview, operating as Jivan Darshan – NDS, collects, uses, and safeguards your information when you visit our website, register for programs, attend workshops, or use our services.",
+
+  "information_we_collect": "1. Personal Information We Collect",
+  "information_content_1": "We may collect the following information:",
+  "information_content_2": "Personal Information:",
+  "information_list_1": "Full Name",
+  "information_list_2": "Phone Number",
+  "information_list_3": "Email Address",
+  "information_list_4": "Age (if voluntarily provided)",
+  "information_list_5": "City / Location",
+  "information_list_6": "Information shared during consultations, registrations, or inquiries",
+  "information_content_3": "Payment Information: Payments are processed securely through authorized third-party payment gateways. Storeview does not store card or banking details.",
+  "information_content_4": "Automatically Collected Data: Device information, IP address, browser type, pages visited, and usage analytics.",
+
+  "use_of_information": "2. Why We Collect Your Information",
+  "use_content_1": "We use your information to:",
+  "use_list_1": "Provide programs, consultations, and wellness services",
+  "use_list_2": "Communicate important updates and confirmations",
+  "use_list_3": "Respond to queries and support requests",
+  "use_list_4": "Improve website performance and user experience",
+  "use_list_5": "Send informational or promotional communication (with consent)",
+  "use_list_6": "Maintain records and ensure security",
+  
+  "health_information": "Health & Lifestyle Information",
+  "health_information_content_1": "Any health or lifestyle information shared by you is voluntary and used only for awareness, educational guidance, and wellness support.",
+  "health_information_content_2": "Jivan Darshan – NDS does not diagnose, treat, or cure any medical condition.",
+
+  "sharing_information": "3. Sharing of Information",
+  "sharing_information_content_1": "Storeview operating as Jivan Darshan – NDS does not sell or rent your personal information.",
+  "sharing_information_content_2": "Your information may be shared only with:",
+  "sharing_list_1": "Payment gateways for secure transactions",
+  "sharing_list_2": "Email, SMS, or communication platforms for updates",
+  "sharing_list_3": "Analytics tools to improve website performance",
+  "sharing_information_content_3": "All partners are required to maintain data confidentiality.",
+
+  "cookies": "4. Cookies & Tracking Technologies",
+  "cookies_content_1": "We may use cookies and similar technologies to:",
+  "cookies_list_1": "Improve user experience",
+  "cookies_list_2": "Analyze website traffic",
+  "cookies_list_3": "Understand user behaviour",
+  "cookies_content_2": "You may disable cookies through your browser settings, however some features may not function properly.",
+
+  "data_security": "5. How We Protect Your Information",
+  "data_security_content_1": "We implement reasonable security measures including encrypted servers, secure hosting, and protected access controls.",
+  "data_security_content_2": "However, no internet transmission is completely secure. By using our website, you acknowledge this risk.",
+
+  "data_retention": "Data Retention",
+  "data_retention_content": "We retain your personal information only for as long as necessary to provide services and comply with legal obligations.",
+
+  "user_rights": "6. Your Rights",
+  "user_rights_content_1": "You have the right to:",
+  "user_rights_list_1": "Request access to your stored data",
+  "user_rights_list_2": "Correct inaccurate information",
+  "user_rights_list_3": "Withdraw promotional communication consent",
+  "user_rights_list_4": "Request deletion of your data (subject to legal requirements)",
+  "user_rights_content_2": "You can contact us to exercise these rights.",
+
+  "third_party_links": "Third-Party Links",
+  "third_party_links_content": "Our website may contain links to external websites. We are not responsible for the privacy practices of third-party websites.",
+
+  "children_privacy": "Children’s Privacy",
+  "children_privacy_content": "Our services are not intended for individuals under 18 years without parental consent. We do not knowingly collect data from minors.",
+
+  "changes_policy": "7. Policy Updates",
+  "changes_policy_content": "We may update this Privacy Policy from time to time. Changes will be posted on this page.",
+
+  "consent": "Consent",
+  "consent_content": "By using our website, registering for programs, or sharing your information, you consent to this Privacy Policy.",
+
+  "contact": "8. Contact Information",
+  "contact_content": "For privacy-related queries contact us at:\n📧 info@jivandarshan.life"
+} ,
+    "refund": {
+  "title": "Refund, Return & Cancellation Policy",
+  "subtitle": "Jivan Darshan – New Diet System (NDS) | Managed by Storeview",
+
+  "general_policy": "Overview",
+  "general_policy_content_1": "Jivan Darshan – New Diet System (NDS) is a wellness brand owned and operated by Storeview. This policy applies to all purchases including books, physical products, wellness materials, programs, workshops, consultations, therapies, and digital content.",
+  "general_policy_content_2": "By placing an order or enrolling in any service, you agree to the terms outlined in this Refund, Return & Cancellation Policy.",
+
+  "books_products": "Books & Physical Products",
+  "books_products_content_1": "Eligible for Return / Replacement:",
+  "books_products_list_1": "Wrong product received",
+  "books_products_list_2": "Damaged product received",
+  "books_products_list_3": "Package received in torn or tampered condition",
+  "books_products_list_4": "Product missing inside the package",
+  "books_products_list_5": "Manufacturing defect or printing issue",
+  "books_products_content_2": "Return requests must be raised within 48 hours of delivery with photo or video proof.",
+  "books_products_content_3": "Non-Returnable Situations:",
+  "books_products_list_6": "Change of mind after purchase",
+  "books_products_list_7": "Incorrect order placed by customer",
+  "books_products_list_8": "Used or opened products",
+  "books_products_list_9": "Products damaged after delivery",
+  "books_products_list_10": "Delay caused by courier services",
+
+  "refunds_products": "Refunds for Products",
+  "refunds_products_list_1": "After verification, replacement, refund, or store credit may be provided.",
+  "refunds_products_list_2": "Decision depends on product condition, availability, and courier confirmation.",
+  "refunds_products_list_3": "Refunds are processed to the original payment method.",
+  "refunds_products_list_4": "Refund processing may take 3–7 working days after approval.",
+
+  "programs": "Programs, Courses & Workshops",
+  "programs_list_1": "Fees paid for programs, workshops, retreats, kriyas, and courses are non-refundable once confirmed.",
+  "programs_list_2": "Cancellation before program start may be considered for partial credit at our discretion.",
+  "programs_list_3": "Once the program begins, no refund or transfer is allowed.",
+
+  "consultations": "Consultations & Therapy Sessions",
+  "consultations_list_1": "Consultation and therapy bookings are non-refundable once confirmed.",
+  "consultations_list_2": "Rescheduling may be allowed with prior notice subject to availability.",
+  "consultations_list_3": "Missed sessions without prior notice are non-refundable.",
+
+  "digital_content": "Online Programs & Digital Content",
+  "digital_content_content": "Payments for online programs, recorded sessions, downloadable content, e-books, and digital materials are strictly non-refundable once access is provided.",
+
+  "cancellation_by_us": "Cancellation by Jivan Darshan – NDS",
+  "cancellation_by_us_intro": "If Storeview operating as Jivan Darshan – NDS cancels a product shipment, program, or service due to unavoidable reasons, we may offer:",
+  "cancellation_by_us_list_1": "Full refund, or",
+  "cancellation_by_us_list_2": "Replacement or rescheduled session, or",
+  "cancellation_by_us_list_3": "Store credit for future use",
+  "cancellation_by_us_content": "The final decision will remain at our discretion.",
+
+  "shipping_issues": "Shipping & Delivery Issues",
+  "shipping_issues_list_1": "Delivery timelines are estimates and may vary depending on courier services.",
+  "shipping_issues_list_2": "Jivan Darshan – NDS is not responsible for delays due to courier issues, weather, or incorrect customer details.",
+  "shipping_issues_list_3": "Re-shipping charges may apply for failed deliveries caused by customer unavailability.",
+
+  "payment_charges": "Payment Gateway & Transaction Charges",
+  "payment_charges_content": "Any payment gateway or transaction charges incurred during refunds may be deducted from the refund amount.",
+
+  "no_guarantee": "No Guarantee of Results",
+  "no_guarantee_content": "Refunds will not be issued based on dissatisfaction with results from programs, consultations, or wellness guidance as outcomes vary individually.",
+
+  "changes_policy": "Changes to Policy",
+  "changes_policy_content": "Jivan Darshan – NDS reserves the right to update this policy at any time. Changes will be posted on this page.",
+
+  "contact": "Contact Information",
+  "contact_content": "For refund, return, or cancellation requests, contact us at:\n📧 info@jivandarshan.life"
+},
+    "shipping": {
+  "title": "Shipping Policy",
+  "subtitle": "Jivan Darshan – New Diet System (NDS) | Managed by Storeview",
+
+  "general_information": "Overview",
+  "general_information_content_1": "Jivan Darshan – New Diet System (NDS) is a wellness brand owned and operated by Storeview. This Shipping Policy applies to all physical products, books, and materials ordered through our website.",
+  "general_information_content_2": "By placing an order with Jivan Darshan – NDS, you agree to the shipping terms outlined below.",
+
+  "shipping_locations": "1. Where We Deliver",
+  "shipping_locations_list_1": "We currently deliver across India.",
+  "shipping_locations_list_2": "Delivery is available in major cities, Tier-2 & Tier-3 towns, and select remote locations subject to courier availability.",
+
+  "order_processing": "2. Order Processing Time",
+  "order_processing_list_1": "Orders are processed within 24–48 working hours after successful payment confirmation.",
+  "order_processing_list_2": "Orders are not processed on Sundays or public holidays.",
+  "order_processing_list_3": "During workshops, launches, or high-demand periods, processing time may extend by 1–2 working days.",
+
+  "delivery_time": "3. Estimated Delivery Time",
+  "delivery_time_list_1": "Metro Cities: 3–5 business days",
+  "delivery_time_list_2": "Tier-1 & Tier-2 Cities: 4–7 business days",
+  "delivery_time_note": "Remote or rural locations may take 7–10 business days depending on courier availability.",
+
+  "shipping_charges": "4. Shipping Charges",
+  "shipping_charges_list_1": "Shipping charges are calculated based on location, package weight, and order value.",
+  "shipping_charges_list_2": "Free shipping may be available during promotions or above a minimum order amount.",
+
+  "order_tracking": "5. Tracking & Updates",
+  "order_tracking_list_1": "Once your order is dispatched, tracking details will be shared via Email, SMS, or WhatsApp.",
+  "order_tracking_list_2": "Customers are responsible for tracking shipments using the provided tracking information.",
+
+  "incorrect_address": "6. Incorrect or Incomplete Address",
+  "incorrect_address_list_1": "Please ensure your shipping address and contact details are accurate.",
+  "incorrect_address_list_2": "Jivan Darshan – NDS is not responsible for delays or non-delivery due to incorrect or incomplete information provided by the customer.",
+
+  "damaged_shipments": "7. Damaged or Missing Items",
+  "damaged_shipments_list_1": "If your package arrives damaged, please notify us within 24–48 hours with photos or video proof.",
+  "damaged_shipments_list_2": "We will review and arrange replacement or refund as applicable.",
+  "damaged_shipments_list_3": "Requests after the reporting window may not be accepted.",
+
+  "multiple_items": "8. Multiple Items",
+  "multiple_items_list_1": "Orders containing multiple items may be shipped separately depending on availability.",
+  "multiple_items_list_2": "No additional shipping charges will be applied unless informed in advance.",
+
+  "failed_delivery": "9. Non-Delivery / Failed Delivery",
+  "failed_delivery_list_1": "If delivery fails due to customer unavailability, incorrect details, or refusal, re-shipping charges may apply.",
+  "failed_delivery_list_2": "Repeated failed delivery attempts may result in order cancellation.",
+
+  "force_majeure": "10. Delays Beyond Our Control",
+  "force_majeure_content": "Storeview operating as Jivan Darshan – NDS is not responsible for delivery delays caused by weather conditions, natural disasters, strikes, holidays, or courier service disruptions.",
+
+  "changes_policy": "Changes to Shipping Policy",
+  "changes_policy_content": "We reserve the right to update this Shipping Policy at any time. Changes will be posted on this page.",
+
+  "contact": "Contact Information",
+  "contact_content": "For shipping-related queries, contact us at:\n📧 info@jivandarshan.life"
+},
+    "attemptpage":{
+    "Error_Loading_Attemp":"Error Loading Attemp"
+    },
+    "examResult":{
+        "Loading_your_results":"Error Loading Attempt"
+    },
+     "program": {
+    "enrollment": "Program Enrollment",
+    "confirm_enrollment": "Confirm Program Enrollment",
+    "request_received": "Request Received!",
+    "thank_you_message_1": "Thank you for choosing ",
+    "thank_you_message_2": " Our team will contact you shortly.",
+    "selected_plan_label": "Selected Plan"
+  },
+   "form": {
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "email": "Email",
+    "phone_number": "Phone Number"
+  },
+   "errors": {
+    "invalid_phone": "Enter a valid 10-digit Indian phone number",
+    "terms_required": "You must agree to the Terms & Conditions",
+    "load_durations": "Could not load available durations",
+    "load_stay_types": "Could not load stay types",
+    "enrollment_failed": "Could not send enrollment request. Please try again."
+  },
+  "products":{
+      "error_fetch":"Failed to load products.",
+    "search_results_for":"Search results for",
+    "page_title":"Natural Health Products – Jivan Darshan",
+    "books_title":"Books – Jivan Darshan",
+    "meta_description":"Discover natural wellness products, books, and tools for a healthy lifestyle.",
+    "showing_results_for":"Showing results for",
+    "no_products_found":"No products found",
+    "try_different_search":"Try a different search",
+    "check_back_later":"Check back later",
+    "see_all_products":"See all products",
+    "view_details":"View Details"
+  },
+  "lmsCourseDetail": {
+    "breadcrumb": {
+      "all_courses": "All Courses"
+    },
+    "buttons": {
+      "enroll_now": "Enroll Now",
+      "already_enrolled": "Already Enrolled",
+      "confirm_enrollment": "Confirm Enrollment",
+      "processing": "Processing...",
+      "close": "Close",
+      "join_whatsapp": "Join WhatsApp Group"
+    },
+    "sections": {
+      "about_course": "About This Course",
+      "course_content": "Course Content",
+      "course_highlights": "Course Highlights",
+      "instructor": "Instructor"
+    },
+    "labels": {
+      "duration": "Duration",
+      "price": "Price",
+      "instructor": "Instructor",
+      "updated": "Updated",
+      "video": "Video",
+      "watch_now": "Watch Now",
+      "pdf_notes": "PDF Notes",
+      "view_pdf": "View PDF",
+      "locked": "Locked",
+      "active": "Active"
+    },
+    "tags": {
+      "beginner": "Beginner",
+      "english": "English"
+    },
+    "messages": {
+      "no_lectures": "No lectures added to this course yet.",
+      "loading_video": "Loading video...",
+      "loading_pdf": "Loading PDF... Please wait",
+      "failed_pdf": "Failed to load PDF",
+      "open_pdf": "Open PDF",
+      "complete_enrollment": "Complete Your Enrollment",
+      "enrollment_sent": "Enrollment Request Sent!",
+      "team_contact": "Our team will contact you shortly.",
+      "first_name": "First Name",
+      "last_name": "Last Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "back_to_courses": "Back to Courses",
+      "oops": "Oops!",
+      "course_not_found": "Course not found",
+      "enroll_to_access":"Enroll to Access"
+    }
+  },
+  "events": {
+    "title": "Expert-Led Satvic Events",
+    "subtitle": "Join transformative sessions to master balanced, healthy living.",
+    "search_placeholder": "Search by title...",
+    "filters": {
+      "all": "All",
+      "upcoming": "Upcoming",
+      "ongoing": "Ongoing",
+      "past": "Past"
+    },
+    "calendar": "Calendar",
+    "no_events": "No events match your search or filter.",
+    "not_available": "Not Available",
+    "add_to_cart": "Add to Cart",
+    "added": "Added",
+    "closed": "Closed",
+    "calendar_title": "Event Calendar"
+  },
+  "checkoutSuccess":{
+     "orderConfirmed": "Order Confirmed!",
+  "thankYou": "Thank you for choosing Jivan Darshan",
+  "orderNumber": "Order Number",
+  "totalAmount": "Total Amount",
+  "codTitle": "COD Payment Pending",
+  "codDesc": "Your order has been placed successfully. Please keep the exact amount ready for payment upon delivery.",
+  "deliveryTitle": "Delivery Information",
+  "deliveryDesc": "You will receive a confirmation email shortly. Our team will contact you regarding the delivery schedule.",
+  "continueShopping": "Continue Shopping",
+  "backHome": "Back To Home",
+  "needHelp": "Need Help? Contact support@jivandarshan.com",
+  "noOrder": "No order details found",
+  "returnHome": "Return Home",
+  "paymentSuccessful": "Payment Successful",
+  "paymentReceived":"Your online payment has been received successfully.",
+    "registrationConfirmed": "Registration Confirmed",
+    "eventThankYou": "Your event booking has been received successfully.",
+    "registrationNumber": "Registration Number",
+    "registrationSuccessful": "Registration Successful",
+    "registrationReceived": "Your event registration has been completed successfully.",
+    "nextStepsTitle": "Next Steps",
+    "eventNextSteps": "You can check your event registration details in My Enrollments.",
+    "viewEnrollments": "View My Enrollments"
+  },
+   
+  "disease":{
+    "why_choose_us": "Why Choose Us?",
+  "real_recovery_stories": "Real Recovery Stories",
+  "start_healing_journey": "Start Your Healing Journey Today",
+  "take_control_health": "Take control of your health naturally and reclaim your vitality.",
+  "join_full_course": "Join Full Course",
+  "why_us": [
+      {
+        "title": "35+ Years of Experience",
+        "desc": "A legacy of helping thousands recover their health naturally."
+      },
+      {
+        "title": "Root-Cause Based",
+        "desc": "We focus on the origin of the disease, not just the symptoms."
+      },
+      {
+        "title": "Drug-Free & Safe",
+        "desc": "A 100% natural method with no side effects or chemicals."
+      },
+      {
+        "title": "Personalized Care",
+        "desc": "Guidance tailored specifically to your body's unique signals."
+      }
+    ]
+  },
+  "cartDrawer": {
+    "yourCart": "Your Cart",
+    "items": "item",
+    "items_plural": "items",
+    "emptyCart": "Your cart is empty",
+    "emptyDescription": "Add products to see them here.",
+    "browseProducts": "Browse Products",
+    "option": "Option",
+    "price": "Price",
+    "total": "Total",
+    "viewCart": "View Cart",
+    "checkout": "Checkout"
+  },
+   "gallery": {
+    "badge": "Gallery",
+    "title": "Moments & Memories",
+    "subtitle": "A curated collection of our events, workshops, and community moments.",
+    "emptyTitle": "No gallery items yet",
+    "emptyDesc": "Please check back soon for new moments.",
+    "itemFallback": "Gallery Item"
+  },
+  "courseProgress": {
+    "title": "Your Progress",
+    "complete": "Complete",
+    "message": "Keep learning to complete this course!"
+  }
+  
+}

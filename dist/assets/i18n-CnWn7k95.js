@@ -1,0 +1,1 @@
+const u=(r,o="en",t="")=>{if(r==null)return t;if(typeof r=="string")return r;if(Array.isArray(r))return r.filter(Boolean).map(String).join(", ")||t;if(typeof r=="object"&&r!==null){const n=r[o]??r.en??r.hi??r.gu??Object.values(r).find(e=>typeof e=="string"&&e.trim())??t;return typeof n=="string"?n:t}return t};export{u as g};
